@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <AssemblyName>dotnet-backend</AssemblyName>
+    <RootNamespace>ZenMonitor</RootNamespace>
+    <TargetFramework>net11.0</TargetFramework>
+
+    <ImplicitUsings>disable</ImplicitUsings>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <Nullable>enable</Nullable>
+
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <NativeLib>Shared</NativeLib>
+    <PublishAot>true</PublishAot>
+    <SelfContained>true</SelfContained>
+    <UseNativeLibPrefix>false</UseNativeLibPrefix>
+
+    <AnalysisLevel>latest-recommended</AnalysisLevel>
+    <DebugSymbols>false</DebugSymbols>
+    <DebugType>none</DebugType>
+    <OptimizationPreference>Speed</OptimizationPreference>
+  </PropertyGroup>
+
+</Project>

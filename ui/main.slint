@@ -1,0 +1,25 @@
+// SPDX-FileCopyrightText: 2026 Ame <ame@akeoot.org>
+// SPDX-License-Identifier: GPL-3.0-or-later
+
+import { Button, VerticalBox } from "std-widgets.slint";
+
+export component AppWindow inherits Window {
+    in-out property <int> counter: 42;
+    callback request-increase-value();
+    VerticalBox {
+        Text {
+            text: "Demo";
+        }
+
+        Text {
+            text: "Counter: \{root.counter}";
+        }
+
+        Button {
+            text: "Increase value";
+            clicked => {
+                root.request-increase-value();
+            }
+        }
+    }
+}

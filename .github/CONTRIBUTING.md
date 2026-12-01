@@ -1,0 +1,3 @@
+# Contributing to ZenMonitor
+
+Subject to revision soon...

@@ -1,0 +1,27 @@
+root = true
+
+[*]
+# Core settings
+charset = utf-8
+end_of_line = lf
+trim_trailing_whitespace = true
+indent_style = space
+
+# C# Stuff
+[*.cs]
+insert_final_newline = true
+file_header_template = SPDX-FileCopyrightText: 2026 Ame <ame@akeoot.org>\nSPDX-License-Identifier: GPL-3.0-or-later
+dotnet_diagnostic.IDE0073.severity = error
+
+# using
+dotnet_separate_import_directive_groups = true
+dotnet_sort_system_directives_first = true
+
+# Code Block
+csharp_new_line_before_open_brace = all
+csharp_new_line_before_else = true
+csharp_new_line_before_catch = true
+csharp_new_line_before_finally = true
+csharp_new_line_before_members_in_object_initializers = true
+csharp_new_line_before_members_in_anonymous_types = true
+csharp_preserve_single_line_blocks = true

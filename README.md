@@ -1,4 +1,4 @@
-![ZenMonitor](https://raw.githubusercontent.com/Akeoott/ZenMonitor/30e1d65adfb0b51ebb56e1745394234888284dd3/assets/images/ZenMonitor.svg)
+![ZenMonitor](https://raw.githubusercontent.com/Akeoott/ZenMonitor/refs/heads/main/assets/images/ZenMonitor.svg)
 
 ### A system monitor made to be super tiny and fast
 

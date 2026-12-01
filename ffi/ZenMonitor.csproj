@@ -5,10 +5,6 @@
     <RootNamespace>ZenMonitor</RootNamespace>
     <TargetFramework>net11.0</TargetFramework>
 
-    <ImplicitUsings>disable</ImplicitUsings>
-    <InvariantGlobalization>true</InvariantGlobalization>
-    <Nullable>enable</Nullable>
-
     <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
     <NativeLib>Shared</NativeLib>
     <PublishAot>true</PublishAot>

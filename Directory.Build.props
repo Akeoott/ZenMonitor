@@ -1,8 +1,14 @@
 <Project>
 
   <PropertyGroup>
+    <Authors>Ame</Authors>
+    <Version Condition=" '$(Version)' == '' ">1.0.0-local</Version>
     <RepositoryType>git</RepositoryType>
     <RepositoryUrl>https://github.com/Akeoott/ZenMonitor</RepositoryUrl>
+
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <InvariantGlobalization>true</InvariantGlobalization>
   </PropertyGroup>
 
   <ItemGroup>

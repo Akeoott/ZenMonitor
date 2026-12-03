@@ -1,6 +1,6 @@
 ![ZenMonitor](https://raw.githubusercontent.com/Akeoott/ZenMonitor/refs/heads/main/assets/images/ZenMonitor.svg)
 
-### A system monitor made to be super tiny and fast
+### A system monitor made to be tiny, native and fast
 
 [![CodeFactor Grade](https://img.shields.io/codefactor/grade/github/Akeoott/ZenMonitor?style=for-the-badge&logoSize=auto&labelColor=%231a1b1f)](https://www.codefactor.io/repository/github/akeoott/zenmonitor)
 [![Nuget Version](https://img.shields.io/nuget/vpre/ZenMonitor.Core?style=for-the-badge&logo=nuget&label=ZenMonitor.Core&labelColor=%231a1b1f&color=%23a8c7ff)](https://www.nuget.org/packages/ZenMonitor.Core/)
@@ -32,7 +32,7 @@ The app is being developed primarily for Linux. Windows support will follow once
 
 ```bash
 git clone https://github.com/Akeoott/ZenMonitor
-cd ./ZenMonitor/src/
+cd ./ZenMonitor
 # NOTE: requires rust/cargo and dotnet 11 to be installed and set to path
 cargo build
 ```

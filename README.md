@@ -1,4 +1,4 @@
-![ZenMonitor](https://raw.githubusercontent.com/Akeoott/ZenMonitor/refs/heads/main/assets/images/ZenMonitor.svg)
+[![ZenMonitor](https://raw.githubusercontent.com/Akeoott/ZenMonitor/refs/heads/main/assets/images/ZenMonitor.svg)](https://github.com/Akeoott/ZenMonitor)
 
 **[ZenMonitor.Core on GitHub](https://github.com/Akeoott/ZenMonitor.Core/) |
 [ZenMonitor.Core on NuGet](https://www.nuget.org/packages/ZenMonitor.Core/)**
